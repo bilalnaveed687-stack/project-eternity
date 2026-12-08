@@ -1,0 +1,19 @@
+{
+  "name": "Project Eternity",
+  "short_name": "Eternity",
+  "description": "Every star holds a story. Explore the seven realms of Project Eternity.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b18",
+  "theme_color": "#070b18",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

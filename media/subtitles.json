@@ -1,0 +1,78 @@
+{
+  "voice_reference_source": "D:\\eternity\\My Video.mp4",
+  "voice_model": "gemini-3.1-flash-tts-preview / Zubenelgenubi",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0.3,
+      "end": 9.8,
+      "text": "Before time had a name... before the stars found their place... there was only the infinite."
+    },
+    {
+      "scene": 2,
+      "start": 10.2,
+      "end": 19.8,
+      "text": "From that light, a living universe was born. Seven realms, bound together by the Everlight."
+    },
+    {
+      "scene": 3,
+      "start": 20.2,
+      "end": 29.8,
+      "text": "An ancient people flourished beneath its light. The Aetherians built, created, and dreamed among the stars."
+    },
+    {
+      "scene": 4,
+      "start": 30.2,
+      "end": 39.8,
+      "text": "But even eternity can fall silent. The light faded... and the seven realms drifted apart."
+    },
+    {
+      "scene": 5,
+      "start": 40.2,
+      "end": 49.8,
+      "text": "Yet someone remembered. Someone left a path through the darkness... a story waiting to be discovered."
+    },
+    {
+      "scene": 6,
+      "start": 50.3,
+      "end": 59.4,
+      "text": "And then, one day... a new light arrived. Her name was Angela."
+    },
+    {
+      "scene": 7,
+      "start": 60.2,
+      "end": 69.8,
+      "text": "At the heart of the forgotten universe stood Elysium... where the Everlight still waited."
+    },
+    {
+      "scene": 8,
+      "start": 70.1,
+      "end": 79.8,
+      "text": "In Animora, life still whispered through the forest. Every little creature held a piece of the forgotten light."
+    },
+    {
+      "scene": 9,
+      "start": 80.2,
+      "end": 89.7,
+      "text": "In Aurelith, forgotten beauty waited to be created again... one precious memory at a time."
+    },
+    {
+      "scene": 10,
+      "start": 90.1,
+      "end": 99.8,
+      "text": "Beyond the first light, countless wonders remained. Worlds of music, memories, discovery... and secrets yet to unfold."
+    },
+    {
+      "scene": 11,
+      "start": 100.2,
+      "end": 109.8,
+      "text": "Somewhere among these stars, a promise remained. Two lights... connected across eternity."
+    },
+    {
+      "scene": 12,
+      "start": 110.1,
+      "end": 118.0,
+      "text": "This is not simply a world to explore. It is a universe waiting to become yours."
+    }
+  ]
+}
